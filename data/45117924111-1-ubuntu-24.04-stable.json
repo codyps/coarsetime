@@ -1,0 +1,449 @@
+{
+  "schema": 1,
+  "run_id": 45117924111,
+  "run_attempt": 1,
+  "pr": 0,
+  "event": "schedule",
+  "runner": "ubuntu-24.04",
+  "go_selector": "stable",
+  "harness": "4f5c6a99dbb86c7e7f6621297a38f6e82f6d18299a4f2fb0f4f0967f4664cc4c",
+  "config": {
+    "samples": 10,
+    "benchtime": "500ms",
+    "threshold_percent": 10,
+    "threshold_ns": 0.5,
+    "bootstrap_confidence": 0.99,
+    "bootstrap_iterations": 5000
+  },
+  "timestamp": "2026-11-23T05:28:08Z",
+  "environment": {
+    "go": {
+      "GOAMD64": "v1",
+      "GOARCH": "amd64",
+      "GOARM": "",
+      "GOEXPERIMENT": "",
+      "GOOS": "linux",
+      "GOVERSION": "go1.27.4"
+    },
+    "os": "Linux-7.0.0-1014-aws-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "image": "20261116.133.1",
+    "gomaxprocs": 1,
+    "cgo": 0,
+    "cpu_details": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  4\nOn-line CPU(s) list:                     0-3\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) 6975P-C\nCPU family:                              6\nModel:                                   173\nThread(s) per core:                      2\nCore(s) per socket:                      2\nSocket(s):                               1\nStepping:                                1\nBogoMIPS:                                5400.00\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq monitor vmx ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 wbnoinvd ida arat vnmi avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq rdpid bus_lock_detect cldemote movdiri movdir64b md_clear serialize amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities\nVirtualization:                          VT-x\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               96 KiB (2 instances)\nL1i cache:                               128 KiB (2 instances)\nL2 cache:                                4 MiB (2 instances)\nL3 cache:                                480 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-3\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS Not affected; BHI BHI_DIS_S\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+    "clocksource": "tsc"
+  },
+  "samples": {
+    "head": {
+      "NowInstant": [
+        {
+          "ns": 8.339,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 8.293,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 8.501,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 8.286,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 8.32,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 8.315,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 8.345,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 8.36,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 8.321,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 8.302,
+          "bytes": 0,
+          "allocs": 0
+        }
+      ],
+      "Since": [
+        {
+          "ns": 9.149,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 9.132,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 9.44,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 9.166,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 9.139,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 9.12,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 9.368,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 9.11,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 9.134,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 9.223,
+          "bytes": 0,
+          "allocs": 0
+        }
+      ],
+      "Now": [
+        {
+          "ns": 7.39,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.355,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.558,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.361,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.242,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.48,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.241,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.369,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.213,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.223,
+          "bytes": 0,
+          "allocs": 0
+        }
+      ],
+      "UnixNano": [
+        {
+          "ns": 7.159,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.092,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 6.944,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.199,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.159,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 6.97,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.123,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.127,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 7.091,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 6.956,
+          "bytes": 0,
+          "allocs": 0
+        }
+      ],
+      "TimeNow": [
+        {
+          "ns": 46.74,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.67,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.68,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.74,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.71,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.75,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.68,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.68,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.75,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.67,
+          "bytes": 0,
+          "allocs": 0
+        }
+      ],
+      "TimeSince": [
+        {
+          "ns": 27.15,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 27.13,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 27.13,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 27.15,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 27.13,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 27.16,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 28.99,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 27.1,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 27.13,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 27.13,
+          "bytes": 0,
+          "allocs": 0
+        }
+      ],
+      "TimeUnixNano": [
+        {
+          "ns": 46.93,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 47.1,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.89,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.87,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.96,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.85,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.9,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.9,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 47.22,
+          "bytes": 0,
+          "allocs": 0
+        },
+        {
+          "ns": 46.9,
+          "bytes": 0,
+          "allocs": 0
+        }
+      ]
+    }
+  },
+  "commits": {
+    "head": "91fec5fe3881110dfe4a83290af743bb376e7a28"
+  },
+  "summary": {
+    "NowInstant": {
+      "ns": 8.3205,
+      "bytes": 0.0,
+      "allocs": 0.0,
+      "speedup": 5.61624889933255
+    },
+    "Since": {
+      "ns": 9.143999999999998,
+      "bytes": 0.0,
+      "allocs": 0.0,
+      "speedup": 2.969408639115806
+    },
+    "Now": {
+      "ns": 7.3580000000000005,
+      "bytes": 0.0,
+      "allocs": 0.0,
+      "speedup": 6.3475120268865135
+    },
+    "UnixNano": {
+      "ns": 7.1075,
+      "bytes": 0.0,
+      "allocs": 0.0,
+      "speedup": 6.612795161072316
+    },
+    "TimeNow": {
+      "ns": 46.695,
+      "bytes": 0.0,
+      "allocs": 0.0
+    },
+    "TimeSince": {
+      "ns": 27.13,
+      "bytes": 0.0,
+      "allocs": 0.0
+    },
+    "TimeUnixNano": {
+      "ns": 46.9,
+      "bytes": 0.0,
+      "allocs": 0.0
+    }
+  },
+  "run_url": "https://github.com/codyps/coarsetime/actions/runs/45117924111"
+}
