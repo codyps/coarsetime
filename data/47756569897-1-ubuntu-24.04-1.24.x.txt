@@ -1,0 +1,672 @@
+validation: head
+=== RUN   TestPortableAPISurface
+    api_surface_test.go:19: source checkout required for API surface inspection
+--- SKIP: TestPortableAPISurface (0.00s)
+=== RUN   TestAsmcgocallResolution
+--- PASS: TestAsmcgocallResolution (0.00s)
+=== RUN   TestAsmcgocallMissingMetadata
+--- PASS: TestAsmcgocallMissingMetadata (0.00s)
+=== RUN   TestVDSOConcurrentProfiling
+--- PASS: TestVDSOConcurrentProfiling (0.62s)
+=== RUN   TestLinuxCoarseClock
+--- PASS: TestLinuxCoarseClock (0.00s)
+=== RUN   TestLinuxGoMonotonicClock
+--- PASS: TestLinuxGoMonotonicClock (0.01s)
+=== RUN   TestScaleTicks
+--- PASS: TestScaleTicks (0.00s)
+=== RUN   TestInstant
+--- PASS: TestInstant (0.00s)
+=== RUN   TestClockProgress
+--- PASS: TestClockProgress (0.00s)
+=== RUN   TestConcurrentReads
+--- PASS: TestConcurrentReads (0.00s)
+=== RUN   TestSubAgainstBigInt
+--- PASS: TestSubAgainstBigInt (0.00s)
+=== RUN   TestVDSO
+    vdso_linux_test.go:28: monotonic and realtime vDSO fast paths active
+--- PASS: TestVDSO (0.00s)
+=== RUN   TestLinuxGoFallback
+--- PASS: TestLinuxGoFallback (0.01s)
+=== RUN   TestLinuxCoarseClockFailure
+--- PASS: TestLinuxCoarseClockFailure (0.00s)
+=== RUN   TestLinuxRealtimeClock
+--- PASS: TestLinuxRealtimeClock (0.00s)
+=== RUN   TestLinuxWallGoFallback
+--- PASS: TestLinuxWallGoFallback (0.00s)
+=== RUN   TestWallClock
+--- PASS: TestWallClock (0.00s)
+=== RUN   TestConcurrentWallReads
+--- PASS: TestConcurrentWallReads (0.00s)
+=== RUN   TestUnixNanoConcurrent
+--- PASS: TestUnixNanoConcurrent (0.00s)
+PASS
+round: 0
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	53372092	        11.05 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 0
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	46345437	        12.68 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 0
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	62748096	         9.682 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 0
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	62801511	         9.565 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 0
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	12077442	        49.51 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 0
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20887647	        28.63 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 0
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	12001117	        49.86 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 1
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	11952811	        50.00 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 1
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20756055	        28.62 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 1
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	12008106	        49.46 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 1
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	60703270	         9.614 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 1
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	60125962	         9.866 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 1
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	46775302	        12.93 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 1
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	54510205	        10.98 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 2
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	52636098	        10.99 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 2
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	48591151	        12.63 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 2
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	62426245	         9.642 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 2
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	62550261	         9.548 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 2
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	12039234	        49.50 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 2
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20546349	        28.63 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 2
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	11987809	        49.83 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 3
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	11933067	        50.00 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 3
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20775100	        28.71 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 3
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	11898948	        49.46 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 3
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	63037122	         9.484 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 3
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	61987338	         9.634 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 3
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	48545456	        12.84 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 3
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	54841072	        11.00 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 4
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	52693308	        11.02 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 4
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	48163342	        12.82 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 4
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	60166708	         9.755 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 4
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	58406250	         9.483 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 4
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	12101382	        49.43 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 4
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20750539	        28.65 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 4
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	11959180	        49.95 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 5
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	12011486	        50.02 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 5
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20881624	        28.65 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 5
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	12085441	        49.91 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 5
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	63615908	         9.696 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 5
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	60292617	         9.691 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 5
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	48317161	        12.79 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 5
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	52776273	        11.00 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 6
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	53144242	        11.13 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 6
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	46565054	        12.66 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 6
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	59663372	         9.671 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 6
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	60585871	         9.563 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 6
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	12141553	        49.48 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 6
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20485394	        28.67 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 6
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	12042766	        49.89 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 7
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	12028922	        49.80 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 7
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20519956	        28.67 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 7
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	11995363	        49.49 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 7
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	62460278	         9.525 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 7
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	62647789	         9.655 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 7
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	48136448	        12.74 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 7
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	55010174	        11.06 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 8
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	54256076	        11.00 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 8
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	47480070	        13.03 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 8
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	60585405	         9.661 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 8
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	62108406	         9.634 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 8
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	12134142	        49.40 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 8
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20739931	        28.91 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 8
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	11944318	        50.07 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 9
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeUnixNano 	11975911	        50.10 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 9
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeSince 	20624062	        28.65 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 9
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCITimeNow 	12057945	        49.53 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 9
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCIUnixNano 	60653394	         9.570 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 9
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINow 	61196806	         9.700 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 9
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCISince 	47517442	        12.90 ns/op	       0 B/op	       0 allocs/op
+PASS
+
+round: 9
+revision: head
+goos: linux
+goarch: amd64
+pkg: github.com/codyps/coarsetime
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkCINowInstant 	53522870	        10.96 ns/op	       0 B/op	       0 allocs/op
+PASS
+
